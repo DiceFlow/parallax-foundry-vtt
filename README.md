@@ -2,15 +2,19 @@
 
 Paint hills, cliffs, and slopes onto an existing map, then see the terrain shift in perspective as you pan. Parallax works on the standard top-down canvas with Hex and Square grids. No separate 3D scene is needed.
 
-**Requires Foundry VTT v14.** Bring your own scene with a background map. Start in a copy of a scene before using the beta at the table.
+**Supports Foundry VTT v13 and v14.** Version 1.0.0 was tested on 13.351 and 14.369. Bring your own scene with a background map. Start in a copy of a scene before using Parallax at the table.
 
-## 1. Install the early-access ZIP
+## 1. Install Parallax 1.0.0
 
-1. Download **parallax.zip** from the early-access post. If you're using the GitHub release page, use the named asset, not GitHub's auto-generated **Source code (zip)**.
+Once the release is public, paste `https://github.com/DiceFlow/parallax-foundry-vtt/releases/download/v1.0.0/module.json` into **Setup → Add-on Modules → Install Module → Manifest URL**.
+
+For manual installation:
+
+1. Download **parallax.zip** from the GitHub release page. Use the named asset, not GitHub's auto-generated **Source code (zip)**.
 2. On the machine hosting Foundry, extract the included folder into the Foundry User Data directory. The final layout should be       `Data/modules/delitto-terrain-2d/module.json`.
 3. Restart Foundry. Open a World as GM, then go to **Game Settings → Manage Modules**. Enable **Parallax** and click **Save Module Settings**.
 
-If you use a hosted Foundry service, follow its process for uploading a custom module. See [Foundry's Module Management guide](https://foundryvtt.com/article/modules/) for help locating the install options. The GitHub manifest is not a public installer while the early-access repository is private.
+If you use a hosted Foundry service, follow its process for uploading a custom module. See [Foundry's Module Management guide](https://foundryvtt.com/article/modules/) for help locating the install options. The manifest will become publicly installable when both the repository and the v1.0.0 release are public.
 
 ## 2. Paint your first hill
 
@@ -35,4 +39,4 @@ While brushing, hold **Shift** to paint height 0, use **[** and **]** to change 
 
 ## Before running a session
 
-Check the raised area in both GM and player views. In this beta, lighting and third-party weather or Region effects may not match the raised surface. Parallax does not bundle sample maps.
+Check the raised area in both GM and player views. Lighting and third-party weather or Region effects may not match the raised surface. Parallax does not bundle sample maps.
